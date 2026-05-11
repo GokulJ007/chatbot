@@ -1,0 +1,47 @@
+.unauthorized-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 100px);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.unauthorized-box {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+}
+
+.unauthorized-box h1 {
+  color: #d32f2f;
+  margin-bottom: 1rem;
+}
+
+.unauthorized-box p {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.error-code {
+  font-size: 1.2rem;
+  color: #999;
+  font-weight: 500;
+  margin-bottom: 1.5rem !important;
+}
+
+.back-link {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #667eea;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.back-link:hover {
+  background-color: #5568d3;
+}
